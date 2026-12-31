@@ -1,14 +1,4 @@
-import sys
-import subprocess
-
-subprocess.check_call([
-    sys.executable,
-    "-m",
-    "pip",
-    "install",
-    "joblib==1.5.3"
-])
-
+import streamlit as st
 import joblib
 import pandas as pd
 
